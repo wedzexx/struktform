@@ -110,6 +110,11 @@ h2{font-size:clamp(34px,4.2vw,53px);line-height:1.08;letter-spacing:-.07em;font-
 .tags{display:flex;gap:6px;flex-wrap:wrap}
 .tags span{background:#e9e6de;color:#77766f;padding:5px 7px;font-size:7px}
 .project-id{font-size:8px;color:#55554e;letter-spacing:.1em}
+
+.project-demo{display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:10px 13px;background:var(--dark);color:var(--white);font-size:9px;font-weight:700;letter-spacing:.03em;transition:.2s}
+.project-demo:hover{background:#44443f;transform:translateY(-1px)}
+.project-demo span{font-size:12px}
+
 .services{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .service{padding:24px 18px 28px 0;border-right:1px solid var(--line)}
 .service:not(:first-child){padding-left:18px}
@@ -221,12 +226,18 @@ h2{font-size:clamp(34px,4.2vw,53px);line-height:1.08;letter-spacing:-.07em;font-
  <div class="projects">
   <article class="project">
    <div class="project-visual"><div class="project-label">01 / DATA COLLECTION</div><div class="mock-window"><div class="mock-top"><b>TABLE MANAGER</b><span>АНКЕТЫ / ДАННЫЕ</span></div><div class="mock-body"><div class="mock-side"><i></i><i></i><i></i><i></i><i></i></div><div class="mock-main"><div class="mock-title">Последние анкеты</div><div class="mock-muted">Сбор и структурирование ответов</div><div class="mock-metrics"><span></span><span></span><span></span></div><div class="mock-line"></div><div class="mock-line short"></div><div class="mock-line"></div><div class="mock-line short"></div></div></div></div></div>
-   <div class="project-info"><div class="project-title"><h3>TABLE MANAGER</h3><span class="status">В разработке</span></div><p>Telegram-система для последовательного анкетирования, сбора ответов и автоматической записи структурированных данных в Google Sheets.</p><div class="project-meta"><div class="tags"><span>Telegram Bot API</span><span>Apps Script</span><span>Google Sheets</span></div><span class="project-id">SYSTEM 01</span></div></div>
+   <div class="project-info"><div class="project-title"><h3>TABLE MANAGER</h3><span class="status">В разработке</span></div><p>Telegram-система для последовательного анкетирования, сбора ответов и автоматической записи структурированных данных в Google Sheets.</p><div class="project-meta"><div class="tags"><span>Telegram Bot API</span><span>Apps Script</span><span>Google Sheets</span></div><span class="project-id">SYSTEM 01</span></div><a class="project-demo" href="https://t.me/Table_Managerrrrr_bot" target="_blank" rel="noopener noreferrer">Открыть Telegram-бота <span>↗</span></a></div>
   </article>
   <article class="project">
    <div class="project-visual"><div class="project-label">02 / BOOKING WORKFLOW</div><div class="booking-window"><div class="booking-head"><b>BOOKING PRO</b><span>РАСПИСАНИЕ / ЗАПИСЬ</span></div><div class="booking-month">Расписание · Декабрь 2026</div><div class="calendar"><span>ПН</span><span>ВТ</span><span>СР</span><span>ЧТ</span><span>ПТ</span><span>СБ</span><span>ВС</span><span>21</span><span>22</span><span class="active">23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span>01</span><span>02</span><span>03</span></div><div class="booking-foot"><span>Доступные интервалы</span><span>Управление записью ↗</span></div></div></div>
-   <div class="project-info"><div class="project-title"><h3>BOOKING PRO</h3><span class="status">Концепция</span></div><p>Концепция системы бронирования: расписание, заявки и управление записью для специалистов и небольших компаний.</p><div class="project-meta"><div class="tags"><span>Telegram</span><span>Booking logic</span><span>Automation</span></div><span class="project-id">SYSTEM 02</span></div></div>
+   <div class="project-info"><div class="project-title"><h3>BOOKING PRO</h3><span class="status">Концепция</span></div><p>Концепция системы бронирования: расписание, заявки и управление записью для специалистов и небольших компаний.</p><div class="project-meta"><div class="tags"><span>Telegram</span><span>Booking logic</span><span>Automation</span></div><span class="project-id">SYSTEM 02</span></div><a class="project-demo" href="https://t.me/BOOKING_PRrrrrrO_bot" target="_blank" rel="noopener noreferrer">Открыть Telegram-бота <span>↗</span></a></div>
   </article>
+
+  <article class="project">
+   <div class="project-visual"><div class="project-label">03 / REQUEST MANAGEMENT</div><div class="mock-window"><div class="mock-top"><b>ЗАЯВКИ БЕЗ ПОТЕРЬ</b><span>ЗАЯВКИ / ОБРАЩЕНИЯ</span></div><div class="mock-body"><div class="mock-side"><i></i><i></i><i></i><i></i><i></i></div><div class="mock-main"><div class="mock-title">Новые обращения</div><div class="mock-muted">Приём и контроль заявок</div><div class="mock-metrics"><span></span><span></span><span></span></div><div class="mock-line"></div><div class="mock-line short"></div><div class="mock-line"></div><div class="mock-line short"></div></div></div></div></div>
+   <div class="project-info"><div class="project-title"><h3>ЗАЯВКИ БЕЗ ПОТЕРЬ</h3><span class="status">Telegram-бот</span></div><p>Бот для приёма обращений и заявок, чтобы сообщения клиентов не терялись и попадали в удобный рабочий процесс.</p><div class="project-meta"><div class="tags"><span>Telegram</span><span>Заявки</span><span>Автоматизация</span></div><span class="project-id">SYSTEM 03</span></div><a class="project-demo" href="https://t.me/zaiavki_bez_poter_bot" target="_blank" rel="noopener noreferrer">Открыть Telegram-бота <span>↗</span></a></div>
+  </article>
+
  </div>
 </section>
 
