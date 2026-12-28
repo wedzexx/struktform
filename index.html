@@ -93,14 +93,18 @@ h2{font-size:clamp(34px,4.2vw,53px);line-height:1.08;letter-spacing:-.07em;font-
 .mock-metrics span:after{content:"";position:absolute;left:7px;bottom:8px;width:45%;height:5px;background:#b8b5aa}
 .mock-line{height:7px;background:#e9e6de;margin:7px 0;width:90%}
 .mock-line.short{width:58%}
-.booking-window{width:82%;background:#f8f7f2;border:1px solid #cbc7bd;padding:17px;box-shadow:0 18px 45px #24242118}
-.booking-head{display:flex;justify-content:space-between;border-bottom:1px solid #e1ded6;padding-bottom:12px;font-size:8px}
-.booking-head b{font-size:10px;letter-spacing:.1em}
-.booking-month{font-size:14px;font-weight:700;margin:15px 0 10px}
-.calendar{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
-.calendar span{height:27px;background:#eeece5;display:grid;place-items:center;font-size:7px;color:#77766f}
-.calendar span.active{background:#c9c9bd;color:#30302c}
-.booking-foot{display:flex;justify-content:space-between;margin-top:13px;font-size:7px;color:#77766f}
+.warehouse-window{width:82%;background:#f8f7f2;border:1px solid #cbc7bd;padding:17px;box-shadow:0 18px 45px #24242118}
+.warehouse-head{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid #e1ded6;padding-bottom:12px;font-size:8px;color:#77766f}
+.warehouse-head b{font-size:10px;letter-spacing:.1em;color:#33332f}
+.warehouse-summary{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:15px 0 10px}
+.warehouse-summary b{font-size:13px;letter-spacing:-.03em}
+.warehouse-summary small{font-size:7px;color:#77766f}
+.warehouse-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.warehouse-cell{min-height:43px;background:#eeece5;border:1px solid #e2dfd7;padding:7px;display:flex;flex-direction:column;justify-content:space-between}
+.warehouse-cell b{font-size:8px;color:#55554e}
+.warehouse-cell small{font-size:6px;color:#89877f}
+.warehouse-cell.active{background:#d7d8ce;border-color:#a9aa9e}
+.warehouse-foot{display:flex;justify-content:space-between;margin-top:12px;padding-top:10px;border-top:1px solid #e1ded6;font-size:7px;color:#77766f}
 .project-info{padding:19px 8px 12px}
 .project-title{display:flex;justify-content:space-between;gap:12px;align-items:center}
 .project-title h3{font-size:18px;letter-spacing:-.04em;margin:0}
@@ -191,7 +195,7 @@ h2{font-size:clamp(34px,4.2vw,53px);line-height:1.08;letter-spacing:-.07em;font-
   <h1>Бизнес начинается <span>со структуры.</span></h1>
   <p class="hero-copy">Проектируем цифровые системы, которые объединяют процессы, данные и инструменты бизнеса. Чтобы каждая задача была на своём месте, а работа — понятной и управляемой.</p>
   <div class="hero-actions"><a class="button" href="#projects">Смотреть проекты <span>↗</span></a><a class="simple-link" href="#idea">Наш подход</a></div>
-  <div class="hero-meta"><span>CRM и автоматизация</span><span>Учёт и бронирование</span></div>
+  <div class="hero-meta"><span>CRM и автоматизация</span><span>Складской учёт и автоматизация</span></div>
  </div>
  <div class="hero-visual">
   <div class="visual-label">STRUCTURE / SYSTEM OVERVIEW</div><div class="visual-no">STRUKTFORM — 001</div>
@@ -230,9 +234,9 @@ h2{font-size:clamp(34px,4.2vw,53px);line-height:1.08;letter-spacing:-.07em;font-
    <div class="project-info"><div class="project-title"><h3>TABLE MANAGER</h3><span class="status">Концепция</span></div><p>Telegram-система для последовательного анкетирования, сбора ответов и автоматической записи структурированных данных в Google Sheets.</p><div class="project-meta"><div class="tags"><span>Telegram Bot API</span><span>Apps Script</span><span>Google Sheets</span></div><span class="project-id">SYSTEM 01</span></div></div>
   </article>
   <article class="project">
-   <div class="project-visual"><div class="project-label">02 / BOOKING WORKFLOW</div><div class="booking-window"><div class="booking-head"><b>BOOKING PRO</b><span>РАСПИСАНИЕ / ЗАПИСЬ</span></div><div class="booking-month">Расписание · Декабрь 2026</div><div class="calendar"><span>ПН</span><span>ВТ</span><span>СР</span><span>ЧТ</span><span>ПТ</span><span>СБ</span><span>ВС</span><span>21</span><span>22</span><span class="active">23</span><span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span><span>31</span><span>01</span><span>02</span><span>03</span></div><div class="booking-foot"><span>Доступные интервалы</span><span>Управление записью ↗</span></div></div></div>
+   <div class="project-visual"><div class="project-label">02 / WAREHOUSE OPERATIONS</div><div class="warehouse-window"><div class="warehouse-head"><b>WAREHOUSE PRO</b><span>ТОВАРЫ / ЯЧЕЙКИ</span></div><div class="warehouse-summary"><b>Карта хранения</b><small>СКЛАД № 01</small></div><div class="warehouse-grid"><div class="warehouse-cell"><b>A-01</b><small>Стеллаж · 12 шт.</small></div><div class="warehouse-cell active"><b>A-02</b><small>Выбранная ячейка</small></div><div class="warehouse-cell"><b>A-03</b><small>Стеллаж · 08 шт.</small></div><div class="warehouse-cell"><b>B-01</b><small>Стеллаж · 24 шт.</small></div><div class="warehouse-cell"><b>B-02</b><small>Стеллаж · 06 шт.</small></div><div class="warehouse-cell"><b>B-03</b><small>Стеллаж · 17 шт.</small></div></div><div class="warehouse-foot"><span>Поиск товара по коду или названию</span><span>Остатки ↗</span></div></div></div>
    <a class="project-demo" href="https://t.me/BOOKING_PRrrrrrO_bot" target="_blank" rel="noopener noreferrer">Открыть Telegram-бота <span>↗</span></a>
-   <div class="project-info"><div class="project-title"><h3>BOOKING PRO</h3><span class="status">Концепция</span></div><p>Концепция системы бронирования: расписание, заявки и управление записью для специалистов и небольших компаний.</p><div class="project-meta"><div class="tags"><span>Telegram</span><span>Booking logic</span><span>Automation</span></div><span class="project-id">SYSTEM 02</span></div></div>
+   <div class="project-info"><div class="project-title"><h3>WAREHOUSE PRO</h3><span class="status">В разработке</span></div><p>Telegram-система для работников склада: поиск товара по названию или коду, просмотр наличия и точного места хранения, оформление поступлений, выдачи и перемещений. Каждая операция фиксируется в журнале.</p><div class="project-meta"><div class="tags"><span>Telegram Bot API</span><span>Apps Script</span><span>Google Sheets</span></div><span class="project-id">SYSTEM 02</span></div></div>
   </article>
 
   <article class="project">
@@ -250,7 +254,7 @@ h2{font-size:clamp(34px,4.2vw,53px);line-height:1.08;letter-spacing:-.07em;font-
   <article class="service"><div class="service-no">01 / COMMUNICATION</div><div class="service-icon">↗</div><h3>Telegram-боты</h3><p>Анкеты, заявки, уведомления и автоматизированные сценарии общения.</p></article>
   <article class="service"><div class="service-no">02 / MANAGEMENT</div><div class="service-icon">▤</div><h3>CRM и процессы</h3><p>Клиенты, обращения, статусы задач и прозрачная организация работы.</p></article>
   <article class="service"><div class="service-no">03 / ACCOUNTING</div><div class="service-icon">⌗</div><h3>Системы учёта</h3><p>Структурирование информации, операции, таблицы и контроль данных.</p></article>
-  <article class="service"><div class="service-no">04 / SCHEDULING</div><div class="service-icon">◷</div><h3>Бронирование</h3><p>Расписание, запись, доступность времени и управление заявками.</p></article>
+  <article class="service"><div class="service-no">04 / SCHEDULING</div><div class="service-icon">◷</div><h3>Складская логистика</h3><p>Поиск товаров, адресное хранение, контроль остатков и движение товаров между местами хранения.</p></article>
  </div>
 </section>
 
